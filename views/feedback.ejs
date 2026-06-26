@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback System</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+        }
+
+        .box{
+            width:400px;
+            margin:50px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        input, textarea, select{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+        }
+
+        button{
+            background:blue;
+            color:white;
+            padding:10px;
+            width:100%;
+            border:none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Student Feedback Form</h2>
+
+<form action="/api/feedback/add" method="POST">
+
+<input 
+type="text" 
+name="studentName" 
+placeholder="Student Name"
+required>
+
+
+<input 
+type="email" 
+name="email" 
+placeholder="Email"
+required>
+
+
+<input 
+type="text" 
+name="facultyName" 
+placeholder="Faculty Name"
+required>
+
+
+<input 
+type="text" 
+name="subject" 
+placeholder="Subject"
+required>
+
+
+<select name="rating">
+
+<option value="5">5 - Excellent</option>
+<option value="4">4 - Good</option>
+<option value="3">3 - Average</option>
+<option value="2">2 - Poor</option>
+<option value="1">1 - Bad</option>
+
+</select>
+
+
+<textarea 
+name="message"
+placeholder="Your Feedback">
+</textarea>
+
+
+<button type="submit">
+Submit Feedback
+</button>
+
+
+</form>
+
+
+</div>
+
+</body>
+</html>

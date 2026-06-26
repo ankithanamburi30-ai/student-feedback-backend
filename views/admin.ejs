@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Admin Dashboard</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+}
+
+table{
+    width:90%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+}
+
+h2{
+    text-align:center;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h2>Student Feedback Dashboard</h2>
+
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Faculty</th>
+<th>Subject</th>
+<th>Rating</th>
+<th>Message</th>
+</tr>
+
+
+<% feedbacks.forEach(function(item){ %>
+
+
+<tr>
+
+<td><%= item.studentName %></td>
+
+<td><%= item.email %></td>
+
+<td><%= item.facultyName %></td>
+
+<td><%= item.subject %></td>
+
+<td><%= item.rating %></td>
+
+<td><%= item.message %></td>
+
+
+</tr>
+
+
+<% }) %>
+
+
+</table>
+
+
+</body>
+
+</html>
